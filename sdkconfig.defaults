@@ -1,0 +1,27 @@
+# ESP32-S3 Mouse Jiggler Configuration
+
+# Target
+CONFIG_IDF_TARGET="esp32s3"
+
+# USB Configuration
+CONFIG_TINYUSB_HID_ENABLED=y
+
+# Use internal USB PHY
+CONFIG_TINYUSB_RHPORT_HS=n
+
+# Increase stack sizes for USB tasks
+CONFIG_TINYUSB_TASK_STACK_SIZE=4096
+
+# Enable HID
+CONFIG_TINYUSB_HID_COUNT=1
+
+# Logging level (reduce for production)
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+CONFIG_LOG_DEFAULT_LEVEL=3
+
+# Flash size (adjust based on your board)
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="4MB"
+
+# Partition table
+CONFIG_PARTITION_TABLE_SINGLE_APP=y

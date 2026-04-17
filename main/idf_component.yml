@@ -1,0 +1,6 @@
+## IDF Component Manager Manifest File
+dependencies:
+  espressif/esp_tinyusb: "^1.4.0"
+  idf:
+    version: ">=5.0.0"
+  # Note: esp_tinyusb supports both HID and CDC simultaneously
